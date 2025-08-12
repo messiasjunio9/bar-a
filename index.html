@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FC Barcelona</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-content container">
+            <div class="logo">
+                <a href="index.html"><img src="b07f8317e85a90b5e7a20eb78f160e19.png" alt="Logo do FC Barcelona"></a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="noticias.html">Notícias</a></li>
+                    <li><a href="elenco.html">Elenco</a></li>
+                    <li><a href="galeria.html">Galeria</a></li>
+                    <li><a href="loja.html">Loja</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" aria-controls="main-nav" aria-expanded="false">
+                <span class="sr-only">Abrir menu</span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </header>
+    <div class="overlay"></div>
+
+    <main>
+        <div class="hero-banner">
+            <div class="hero-content">
+                <h1>Visca el Barça!</h1>
+                <p>Todas as notícias, resultados e a paixão blaugrana em um só lugar.</p>
+            </div>
+        </div>
+
+        <section id="destaque" class="destaque-secao container">
+            <h2 class="section-title">Em Destaque</h2>
+            <div class="carousel-wrapper">
+                <div class="carousel-container">
+                    <div class="destaque-card">
+                        <div class="destaque-imagem-wrapper">
+                            <img src="pedri-barcelona-celta.webp" alt="Pedri em destaque">
+                        </div>
+                        <div class="destaque-info">
+                            <h3>Pedri lidera o meio-campo em vitória crucial do Barça</h3>
+                            <p>O jovem talento demonstrou mais uma vez sua qualidade, sendo fundamental na vitória da equipe. A torcida celebrou no Camp Nou.</p>
+                        </div>
+                    </div>
+                    <div class="destaque-card">
+                        <div class="destaque-imagem-wrapper">
+                            <img src="Ter-Stegen-bloquea-los-nuevos-fichajes-del-Barca.jpg" alt="Ter Stegen em destaque">
+                        </div>
+                        <div class="destaque-info">
+                            <h3>Impasse com Ter Stegen: o futuro do goleiro no Barça em xeque</h3>
+                            <p>O craque alemão se desentendeu com a diretoria em meio à pré-temporada, gerando um processo disciplinar e rumores de uma possível saída. Entenda a situação.</p>
+                        </div>
+                    </div>
+                    <div class="destaque-card">
+                        <div class="destaque-imagem-wrapper">
+                            <img src="858924198_13010979_1706x960.webp" alt="Time do Barça">
+                        </div>
+                        <div class="destaque-info">
+                            <h3>Pré-temporada 100%: o novo Barça de Flick empolga a torcida</h3>
+                            <p>Sob o comando do novo treinador, a equipe catalã terminou a turnê asiática invicta, com atuações de destaque de Gavi e Rashford. A esperança por uma temporada de sucesso é grande.</p>
+                        </div>
+                    </div>
+                    <div class="destaque-card">
+                        <div class="destaque-imagem-wrapper">
+                            <img src="19-Lamine.webp" alt="Lamine Yamal e Joan Laporta">
+                        </div>
+                        <div class="destaque-info">
+                            <h3>Lamine Yamal renova e assume a camisa 10 em meio a polêmicas</h3>
+                            <p>O jovem prodígio do Barcelona, agora com a lendária camisa 10, renovou seu contrato, mas o momento é de turbulência. Uma festa de aniversário e uma oferta bilionária movimentaram os bastidores do clube.</p>
+                        </div>
+                    </div>
+                </div>
+                <button id="carousel-prev" class="carousel-button prev"><i class="fas fa-chevron-left"></i></button>
+                <button id="carousel-next" class="carousel-button next"><i class="fas fa-chevron-right"></i></button>
+                <div class="carousel-indicators">
+                    <span class="indicator active"></span>
+                    <span class="indicator"></span>
+                    <span class="indicator"></span>
+                    <span class="indicator"></span>
+                </div>
+            </div>
+        </section>
+
+        <section id="ultimas-noticias" class="ultimas-noticias-secao container">
+            <h2 class="section-title">Últimas Notícias</h2>
+            <div class="noticias-grid">
+                <div class="noticia-card">
+                    <img src="2024-08-07_hans_dieter-Flick_Barcellona-1.jpg" alt="Notícia 1">
+                    <div class="noticia-info">
+                        <h3>Flick implementa nova tática e surpreende a todos no treino</h3>
+                        <p>O treinador alemão está revolucionando os métodos de treinamento e a equipe já mostra resultados promissores.</p>
+                    </div>
+                </div>
+                <div class="noticia-card">
+                    <img src="1359785-Gavi-HD-Wallpaper.jpg" alt="Notícia 2">
+                    <div class="noticia-info">
+                        <h3>Análise: qual o futuro de Gavi no meio-campo do Barça?</h3>
+                        <p>Com a chegada de novos jogadores, a posição de Gavi está em debate. Analisamos o que o espera para a nova temporada.</p>
+                    </div>
+                </div>
+                <div class="noticia-card">
+                    <img src="11-Raphinha.webp" alt="Notícia 3">
+                    <div class="noticia-info">
+                        <h3>Barcelona anuncia renovação de patrocínio com a Nike</h3>
+                        <p>Um dos contratos mais longos e lucrativos do futebol foi renovado, garantindo um futuro financeiro mais estável para o clube.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="jogos" class="jogos-secao container">
+            <h2 class="section-title">Próximos Jogos</h2>
+            <div class="jogos-container">
+                <div class="jogo-card">
+                    <div class="jogo-info">
+                        <h4>La Liga</h4>
+                        <p>15 de agosto, 16h00</p>
+                        <div class="times">
+                            <span class="time-nome">Barcelona</span>
+                            <span class="time-vs">vs</span>
+                            <span class="time-nome">Valência</span>
+                        </div>
+                    </div>
+                    <div class="jogo-detalhes">
+                        <i class="fas fa-map-marker-alt"></i> Camp Nou
+                    </div>
+                </div>
+                <div class="jogo-card">
+                    <div class="jogo-info">
+                        <h4>Champions League</h4>
+                        <p>20 de agosto, 15h45</p>
+                        <div class="times">
+                            <span class="time-nome">Paris SG</span>
+                            <span class="time-vs">vs</span>
+                            <span class="time-nome">Barcelona</span>
+                        </div>
+                    </div>
+                    <div class="jogo-detalhes">
+                        <i class="fas fa-map-marker-alt"></i> Parc des Princes
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galerias" class="galerias-secao container">
+            <h2 class="section-title">Galerias</h2>
+            <div class="galerias-content">
+                <div class="galeria-categoria">
+                    <h3 class="galeria-titulo">Basquetebol</h3>
+                    <div class="galerias-grid">
+                        <div class="galeria-card">
+                            <div class="galeria-imagem-container">
+                                <img src="7bd43641-831a-4cc0-b0a3-cea271c1890e_16-9-discover-aspect-ratio_default_0.jpg" alt="Carreira de Abrines no Barça">
+                            </div>
+                            <div class="galeria-info">
+                                <h3>Carreira de Abrines no Barça</h3>
+                                <div class="galeria-meta">
+                                    <span class="galeria-esporte"><i class="fas fa-basketball-ball"></i> BASQUETEBOL</span>
+                                    <span class="galeria-data"><i class="far fa-calendar-alt"></i> 22 de Julho de 25</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="galeria-card">
+                            <div class="galeria-imagem-container">
+                                <img src="2025-05-26_FCBBASQUETvsGIRONA_177.webp" alt="Barça 97-74 Girona">
+                            </div>
+                            <div class="galeria-info">
+                                <h3>Barça 97-74 Girona</h3>
+                                <div class="galeria-meta">
+                                    <span class="galeria-esporte"><i class="fas fa-basketball-ball"></i> BASQUETEBOL</span>
+                                    <span class="galeria-data"><i class="far fa-calendar-alt"></i> 25 de Maio de 25</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="galeria-card">
+                            <div class="galeria-imagem-container">
+                                <img src="BAR-A_LLEIDA-46.webp" alt="Barça 98-72 Hioops Lleida">
+                            </div>
+                            <div class="galeria-info">
+                                <h3>Barça 98-72 Hioops Lleida</h3>
+                                <div class="galeria-meta">
+                                    <span class="galeria-esporte"><i class="fas fa-basketball-ball"></i> BASQUETEBOL</span>
+                                    <span class="galeria-data"><i class="far fa-calendar-alt"></i> 11 de Maio de 25</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="galeria-categoria">
+                    <h3 class="galeria-titulo">Futsal</h3>
+                    <div class="galerias-grid">
+                        <div class="galeria-card">
+                            <div class="galeria-imagem-container">
+                                <img src="99-Rodriguez.webp" alt="A carreira de Javi Rodríguez em fotos">
+                            </div>
+                            <div class="galeria-info">
+                                <h3>A carreira de Javi Rodríguez em fotos</h3>
+                                <div class="galeria-meta">
+                                    <span class="galeria-esporte"><i class="fas fa-futbol"></i> FUTSAL</span>
+                                    <span class="galeria-data"><i class="far fa-calendar-alt"></i> 26 de Julho de 25</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="galeria-card">
+                            <div class="galeria-imagem-container">
+                                <img src="mini__MGA7562.webp" alt="Cartagena 3-2 Barça">
+                            </div>
+                            <div class="galeria-info">
+                                <h3>Cartagena 3-2 Barça</h3>
+                                <div class="galeria-meta">
+                                    <span class="galeria-esporte"><i class="fas fa-futbol"></i> FUTSAL</span>
+                                    <span class="galeria-data"><i class="far fa-calendar-alt"></i> 24 de Junho de 25</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="galeria-card">
+                            <div class="galeria-imagem-container">
+                                <img src="mini_2022-12-10_FCBFUTSALvsJIMBEECARTAGENA_94.jpg" alt="Barça 5-3 Cartagena">
+                            </div>
+                            <div class="galeria-info">
+                                <h3>Barça 5-3 Cartagena</h3>
+                                <div class="galeria-meta">
+                                    <span class="galeria-esporte"><i class="fas fa-futbol"></i> FUTSAL</span>
+                                    <span class="galeria-data"><i class="far fa-calendar-alt"></i> 17 de Junho de 25</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content container">
+            <div class="footer-social">
+                <h3 class="Siga">Siga o Barça</h3>
+                <a href="https://www.facebook.com/fcbarcelona/" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/fcbarcelona/" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/FCBarcelona" class="social-icon"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Messias Júnio. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
